@@ -10,7 +10,7 @@ export default function TodaysProgressSection({
   doneHabits
 }: TodaysProgressSectionProps) {
   return (
-    <div className="flex flex-col gap-2">
+    <div className="flex flex-col gap-3">
       <div>
         <p lang="ko" className="font-bold text-lg text-ink">
           오늘의 진척

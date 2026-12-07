@@ -10,7 +10,7 @@ export default function ProgressBar({
   done
 }: ProgressBarProps) {
   return (
-    <div className="flex gap-2">
+    <div className="flex gap-1">
       {Array.from({ length: total },
         (_, index) => (
           <ProgressBarSegment

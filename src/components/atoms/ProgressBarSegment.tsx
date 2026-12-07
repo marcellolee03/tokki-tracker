@@ -7,7 +7,7 @@ export default function ProgressBarSegment({
 }: ProgressBarSegmentProps) {
   return (
     <div
-      className={`h-2 flex-1 rounded-xs ${filled ? 'bg-ink' : 'bg-line'}`}
+      className={`h-1 flex-1 rounded-xs ${filled ? 'bg-ink' : 'bg-line'}`}
     />
   )
 }
