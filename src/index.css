@@ -1,0 +1,25 @@
+@import '@fontsource-variable/manrope';
+@import '@fontsource-variable/noto-sans-kr';
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Manrope Variable', 'Helvetica Neue', Arial, system-ui, sans-serif;
+  --color-ink: #1C1C1C;
+  --color-muted-text: #60605E;
+  --color-canvas: #F6F6F5;
+  --color-paper: #FFFFFF;
+  --color-toolbar: #FAFAF9;
+  --color-wash: #F0F0EE;
+  --color-line: #DEDEDB;
+  --color-rule: #E9E9E7;
+  --color-control-outline: #8A8A86;
+  --color-dark-hover: #393938;
+  --color-dark-pressed: #090909;
+  --color-disabled: #A09F9D;
+}
+
+@layer base {
+  :lang(ko) {
+    font-family: 'Noto Sans KR Variable', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif;
+  }
+}
